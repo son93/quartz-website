@@ -8,17 +8,17 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "Quartz 4",
+    pageTitle: "My Digital Garden",
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,
     analytics: {
       provider: "plausible",
     },
-    locale: "en-US",
-    baseUrl: "quartz.jzhao.xyz",
-    ignorePatterns: ["private", "templates", ".obsidian"],
-    defaultDateType: "modified",
+    locale: "vi-VN",
+    baseUrl: "son93.github.io/quartz-website",
+    ignorePatterns: ["Private", "private", "Drafts", "Templates", "templates", ".obsidian", "**/Daily Notes/**", "**/*private*.md", "Attachments/private"],
+    defaultDateType: "created",
     theme: {
       fontOrigin: "googleFonts",
       cdnCaching: true,
@@ -73,7 +73,9 @@ const config: QuartzConfig = {
       Plugin.Description(),
       Plugin.Latex({ renderEngine: "katex" }),
     ],
-    filters: [Plugin.RemoveDrafts()],
+    filters: [
+      Plugin.ExplicitPublish(), // Chỉ publish notes có "publish: true"
+    ],
     emitters: [
       Plugin.AliasRedirects(),
       Plugin.ComponentResources(),

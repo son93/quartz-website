@@ -1,3 +1,449 @@
 @use "./base.scss";
 
-// put your custom CSS here!
+// ===================================
+// Custom Styling for Sigman's Wiki
+// Inspired by modern, clean design
+// ===================================
+
+// Smooth scrolling and animations
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+// Enhanced typography
+body {
+  font-size: 16px;
+  line-height: 1.7;
+  letter-spacing: 0.01em;
+}
+
+// Improved article readability
+article {
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    letter-spacing: -0.02em;
+
+    &:first-child {
+      margin-top: 0;
+    }
+  }
+
+  h1 {
+    font-size: 2.25rem;
+    line-height: 1.2;
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+    line-height: 1.3;
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.3rem;
+    border-bottom: 1px solid var(--lightgray);
+  }
+
+  h3 {
+    font-size: 1.35rem;
+    margin-top: 2rem;
+  }
+
+  p {
+    margin-bottom: 1.25rem;
+    line-height: 1.8;
+  }
+
+  // Better list styling
+  ul, ol {
+    margin: 1rem 0;
+    padding-left: 1.75rem;
+
+    li {
+      margin: 0.5rem 0;
+      line-height: 1.7;
+    }
+  }
+}
+
+// Enhanced links
+a {
+  text-decoration: none;
+  transition: all 0.2s ease;
+
+  &:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  &.internal {
+    font-weight: 500;
+    padding: 2px 6px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+
+    &:hover {
+      background-color: var(--secondary);
+      color: var(--light);
+      text-decoration: none;
+    }
+  }
+}
+
+// Beautiful code blocks
+pre {
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1.5rem 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+
+  code {
+    font-size: 0.875rem;
+    line-height: 1.6;
+  }
+}
+
+code {
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.875em;
+  font-weight: 500;
+}
+
+// Enhanced blockquotes
+blockquote {
+  border-left: 4px solid var(--secondary);
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;
+  background: var(--highlight);
+  border-radius: 0 8px 8px 0;
+
+  p {
+    margin: 0.5rem 0;
+
+    &:first-child {
+      margin-top: 0;
+    }
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+// Better table styling
+.table-container {
+  margin: 1.5rem 0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+
+  table {
+    width: 100%;
+    margin: 0;
+
+    th {
+      background: var(--lightgray);
+      font-weight: 600;
+      text-align: left;
+      padding: 0.75rem 1rem;
+      border-bottom: 2px solid var(--secondary);
+    }
+
+    td {
+      padding: 0.75rem 1rem;
+    }
+
+    tr {
+      transition: background-color 0.15s ease;
+
+      &:hover {
+        background: var(--highlight);
+      }
+    }
+  }
+}
+
+// Sidebar improvements
+.sidebar {
+  border-radius: 8px;
+
+  &.left {
+    .page-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+
+      h1 {
+        font-size: 1.5rem;
+      }
+    }
+  }
+}
+
+// Enhanced search
+.search {
+  input {
+    border-radius: 8px;
+    padding: 0.6rem 1rem;
+    border: 1px solid var(--lightgray);
+    transition: all 0.2s ease;
+
+    &:focus {
+      outline: none;
+      border-color: var(--secondary);
+      box-shadow: 0 0 0 3px var(--highlight);
+    }
+  }
+}
+
+// Better Explorer styling
+.explorer {
+  .folder-outer {
+    border-radius: 6px;
+    transition: background-color 0.15s ease;
+
+    &:hover {
+      background: var(--highlight);
+    }
+  }
+}
+
+// Graph improvements
+.graph {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+// Table of Contents styling
+.toc {
+  border-radius: 8px;
+  padding: 1rem;
+  background: var(--highlight);
+
+  ul {
+    list-style: none;
+    padding-left: 0;
+
+    li {
+      margin: 0.4rem 0;
+
+      a {
+        color: var(--darkgray);
+        font-size: 0.9rem;
+        padding: 0.2rem 0.5rem;
+        border-radius: 4px;
+        display: block;
+        transition: all 0.15s ease;
+
+        &:hover {
+          background: var(--secondary);
+          color: var(--light);
+          text-decoration: none;
+        }
+
+        &.active {
+          color: var(--secondary);
+          font-weight: 600;
+        }
+      }
+    }
+  }
+}
+
+// Backlinks styling
+.backlinks {
+  border-radius: 8px;
+  padding: 1rem;
+  background: var(--highlight);
+
+  h3 {
+    font-size: 1rem;
+    margin-top: 0;
+  }
+}
+
+// Tag styling
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+
+  a {
+    background: var(--lightgray);
+    color: var(--darkgray);
+    padding: 0.3rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+
+    &:hover {
+      background: var(--secondary);
+      color: var(--light);
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+  }
+}
+
+// Content meta (date, reading time)
+.content-meta {
+  font-size: 0.875rem;
+  color: var(--gray);
+  margin: 1rem 0;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--lightgray);
+}
+
+// Footer styling
+footer {
+  margin-top: 4rem;
+  padding: 2rem 0;
+  border-top: 1px solid var(--lightgray);
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--gray);
+
+  a {
+    color: var(--secondary);
+    margin: 0 0.5rem;
+
+    &:hover {
+      color: var(--tertiary);
+    }
+  }
+}
+
+// Image improvements
+img {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  }
+}
+
+// Callout improvements
+.callout {
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+  border-left: 4px solid;
+
+  &[data-callout="note"] {
+    border-color: #3b82f6;
+    background: rgba(59, 130, 246, 0.08);
+  }
+
+  &[data-callout="warning"] {
+    border-color: #f59e0b;
+    background: rgba(245, 158, 11, 0.08);
+  }
+
+  &[data-callout="tip"] {
+    border-color: #10b981;
+    background: rgba(16, 185, 129, 0.08);
+  }
+
+  &[data-callout="danger"] {
+    border-color: #ef4444;
+    background: rgba(239, 68, 68, 0.08);
+  }
+}
+
+// Breadcrumbs
+.breadcrumb-container {
+  margin-bottom: 1.5rem;
+  font-size: 0.875rem;
+
+  nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+
+    a {
+      color: var(--gray);
+      transition: color 0.2s ease;
+
+      &:hover {
+        color: var(--secondary);
+      }
+    }
+  }
+}
+
+// Mobile responsiveness improvements
+@media (max-width: 768px) {
+  body {
+    font-size: 15px;
+  }
+
+  article {
+    h1 {
+      font-size: 1.75rem;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+    }
+
+    h3 {
+      font-size: 1.25rem;
+    }
+  }
+}
+
+// Dark mode specific improvements
+:root[saved-theme="dark"] {
+  img {
+    opacity: 0.9;
+
+    &:hover {
+      opacity: 1;
+    }
+  }
+
+  code {
+    background: var(--lightgray);
+  }
+
+  pre {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  }
+}
+
+// Animations
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+article {
+  animation: fadeIn 0.4s ease-out;
+}
+
+// Print styles
+@media print {
+  .sidebar,
+  .backlinks,
+  .graph,
+  footer {
+    display: none !important;
+  }
+
+  article {
+    max-width: 100%;
+  }
+}

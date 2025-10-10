@@ -1,0 +1,101 @@
+name: Sync Vault and Deploy to GitHub Pages
+
+on:
+  # Trigger thủ công
+  workflow_dispatch:
+
+  # Tự động mỗi 6 giờ
+  schedule:
+    - cron: '0 */6 * * *'
+
+  # Hoặc khi push vào branch v4
+  push:
+    branches:
+      - v4
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  sync-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. Checkout Quartz repo
+      - name: Checkout Quartz
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # 2. Setup Node.js
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # 3. Install dependencies
+      - name: Install Quartz dependencies
+        run: npm ci
+
+      # 4. Checkout Private Vault
+      - name: Checkout Obsidian Vault
+        uses: actions/checkout@v4
+        with:
+          repository: son93/obson
+          token: ${{ secrets.VAULT_ACCESS_TOKEN }}
+          path: vault
+          fetch-depth: 0
+
+      # 5. Copy public notes (có publish: true)
+      - name: Sync public notes from vault
+        run: |
+          # Xóa content cũ (trừ index.md)
+          find content -type f ! -name 'index.md' -delete
+
+          # Copy notes có publish: true
+          echo "🔍 Scanning for notes with publish: true..."
+
+          find vault -name "*.md" -type f | while read file; do
+            # Kiểm tra frontmatter có publish: true không
+            if grep -q "^publish: true" "$file" || grep -q "^publish:true" "$file"; then
+              # Tính relative path
+              rel_path="${file#vault/}"
+              target_dir="content/$(dirname "$rel_path")"
+
+              # Tạo folder nếu cần
+              mkdir -p "$target_dir"
+
+              # Copy file
+              cp "$file" "content/$rel_path"
+              echo "✅ Copied: $rel_path"
+            fi
+          done
+
+          # Copy public attachments
+          if [ -d "vault/Attachments" ]; then
+            mkdir -p content/Attachments
+            # Copy tất cả attachments (trừ private)
+            find vault/Attachments -type f ! -path "*/private/*" -exec cp {} content/Attachments/ \; 2>/dev/null || true
+            echo "📎 Copied public attachments"
+          fi
+
+          echo ""
+          echo "📊 Total published notes:"
+          find content -name "*.md" | wc -l
+
+      # 6. Build Quartz
+      - name: Build Quartz
+        run: npx quartz build
+
+      # 7. Upload to GitHub Pages
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      # 8. Deploy to GitHub Pages
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

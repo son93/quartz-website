@@ -16,7 +16,7 @@ const config: QuartzConfig = {
       provider: "plausible",
     },
     locale: "vi-VN",
-    baseUrl: "son93.github.io/quartz-website",
+    baseUrl: "wiki.sigman.io.vn",
     ignorePatterns: ["Private", "private", "Drafts", "Templates", "templates", ".obsidian", "**/Daily Notes/**", "**/*private*.md", "Attachments/private"],
     defaultDateType: "created",
     theme: {

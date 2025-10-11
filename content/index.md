@@ -1,5 +1,6 @@
 ---
 title: Welcome
+publish: true
 ---
 
 # 🌱 Welcome to My Digital Garden

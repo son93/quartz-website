@@ -50,19 +50,19 @@ Công cụ theo dõi tiến độ học tập - giúp bạn biết mình đang �
 
 ## 🎯 Giai Đoạn 1: Nền Tảng (3-6 tháng)
 
-### [01 - Quản trị Chuỗi Cung ứng là gì?](01-Foundation/01%20-%20Quản%20trị%20Chuỗi%20Cung%20ứng%20là%20gì.md)
+### [01 - Quản trị Chuỗi Cung ứng là gì?](01-Foundation/01-Quản-trị-Chuỗi-Cung-ứng-là-gì)
 **Bắt đầu từ con số 0** - Hiểu SCM, 5 dòng chảy cốt lõi, và ứng dụng thực tế từ Tesla đến thanh long Việt Nam.
 
-### [05 - Tổng quan Mô hình SCOR](01-Foundation/05%20-%20Tổng%20quan%20Mô%20hình%20SCOR.md)
+### [05 - Tổng quan Mô hình SCOR](01-Foundation/05-Tổng-quan-Mô-hình-SCOR)
 **Framework chuẩn quốc tế** - 6 quy trình và 5 thuộc tính hiệu suất, cách phân tích chuỗi cung ứng bất kỳ.
 
-### [06 - Key Performance Metrics in SCM](01-Foundation/06%20-%20Key%20Performance%20Metrics%20in%20SCM.md)
+### [06 - Key Performance Metrics trong SCM](01-Foundation/06-Key-Performance-Metrics-trong-SCM)
 **Đo lường hiệu suất** - KPIs, dashboard 2025, và case study từ Red Sea crisis đến nông sản Việt Nam.
 
-### [09 - Little's Law](01-Foundation/09%20-%20Little's%20Law.md)
+### [09 - Little's Law](01-Foundation/09-Little-s-Law)
 **Công cụ toán học mạnh mẽ** - Công thức L = λ × W, ứng dụng trong thực tế và ví dụ từ ngành bán dẫn.
 
-### [10 - Quality Management Basics](01-Foundation/10%20-%20Quality%20Management%20Basics.md)
+### [10 - Quality Management Basics](01-Foundation/10-Quality-Management-Basics)
 **Quản lý chất lượng hệ thống** - TQM, Six Sigma, Cost of Quality, và ví dụ thực tế 2025.
 
 ---

@@ -1,109 +1,223 @@
 ---
-title: "SCM Learning Journey"
+title: "Hành Trình Học Supply Chain Management"
 publish: true
-date: 2025-10-11
-tags:
-  - scm
-  - learning-journey
-  - overview
+date: "2025-10-13"
+tags: ["SCM", "learning", "supply chain", "education"]
 ---
 
-# 🚀 Supply Chain Management Learning Journey
+# 🚀 SCM LEARNING JOURNEY
 
-> **Từ Cơ Bản đến Thạc Sỹ - Với Khả Năng Áp Dụng Thực Tế**
+## Digital Garden: Từ Cơ Bản đến Thạc Sỹ
+
+> **Supply Chain Management với chuyên môn xuất khẩu nông sản Việt Nam**
 >
-> Chuyên biệt: Xuất khẩu nông sản Việt Nam
+> Sầu riêng sang Trung Quốc | Thanh long sang Australia
 
 ---
 
-## 📚 Bắt Đầu Học Tập
+## 📍 BẠN ĐANG Ở ĐÂU?
 
-Chào mừng bạn đến với hành trình học SCM! Đây là một Digital Garden - một khu vườn kiến thức sống và phát triển cùng bạn.
+Chào mừng đến với Digital Garden về Supply Chain Management!
 
-### 🎯 Bạn Sẽ Học Được Gì?
+Đây là **hệ thống học tập hoàn chỉnh** giúp bạn:
+- ✅ Học SCM từ cơ bản đến nâng cao
+- ✅ Viết được luận văn thạc sỹ chất lượng
+- ✅ Chuyên sâu về xuất khẩu nông sản tươi
+- ✅ Áp dụng linh hoạt cho mọi ngữ cảnh
+- ✅ Sẵn sàng career hoặc khởi nghiệp
 
-✅ Hiểu thấu đáo Supply Chain Management từ cơ bản đến nâng cao
-✅ Nắm vững lý thuyết + định lượng + thực hành
-✅ Am hiểu đặc thù chuỗi cung ứng nông sản tươi
-✅ Có khả năng nghiên cứu và viết luận văn thạc sỹ chất lượng
-
----
-
-## 📖 Bài Viết Trong Chuỗi 00-Start-Here
-
-### [🚀 START HERE - SCM Learning Journey](00-Start-Here/🚀%20START%20HERE%20-%20SCM%20Learning%20Journey.md)
-**Điểm khởi đầu chính** - Hướng dẫn toàn diện về cách sử dụng Digital Garden này, lộ trình học tập từ cơ bản đến nâng cao, và các công cụ hỗ trợ.
-
-### [🗺️ Complete Learning Roadmap](00-Start-Here/🗺️%20Complete%20Learning%20Roadmap.md)
-Bản đồ hành trình chi tiết với từng giai đoạn học tập, thời gian ước tính, và các mốc quan trọng (milestones).
-
-### [✨ Why Learn SCM This Way - Benefits](00-Start-Here/✨%20Why%20Learn%20SCM%20This%20Way%20-%20Benefits.md)
-Tại sao nên học SCM theo phương pháp Digital Garden? Những lợi ích độc đáo của phương pháp học này.
-
-### [📈 Learning Progress Tracker](00-Start-Here/📈%20Learning%20Progress%20Tracker.md)
-Công cụ theo dõi tiến độ học tập - giúp bạn biết mình đang ở đâu và cần làm gì tiếp theo.
-
-### [📊 Self-Assessment Checklist](00-Start-Here/📊%20Self-Assessment%20Checklist.md)
-Đánh giá trình độ hiện tại của bạn để xác định điểm khởi đầu phù hợp trong hành trình học tập.
+**Thời gian:** 27-42 tháng (2.25-3.5 năm)
+**Phương pháp:** Digital Garden (non-linear, connected learning)
 
 ---
 
-## 🎯 Giai Đoạn 1: Nền Tảng (3-6 tháng)
+## 🎯 BẮT ĐẦU TỪ ĐÂY
 
-### [01 - Quản trị Chuỗi Cung ứng là gì?](01-Foundation/01-Quản-trị-Chuỗi-Cung-ứng-là-gì)
-**Bắt đầu từ con số 0** - Hiểu SCM, 5 dòng chảy cốt lõi, và ứng dụng thực tế từ Tesla đến thanh long Việt Nam.
+### **📂 Cấu Trúc Học Tập**
 
-### [05 - Tổng quan Mô hình SCOR](01-Foundation/05-Tổng-quan-Mô-hình-SCOR)
-**Framework chuẩn quốc tế** - 6 quy trình và 5 thuộc tính hiệu suất, cách phân tích chuỗi cung ứng bất kỳ.
-
-### [06 - Key Performance Metrics trong SCM](01-Foundation/06-Key-Performance-Metrics-trong-SCM)
-**Đo lường hiệu suất** - KPIs, dashboard 2025, và case study từ Red Sea crisis đến nông sản Việt Nam.
-
-### [09 - Little's Law](01-Foundation/09-Little-s-Law)
-**Công cụ toán học mạnh mẽ** - Công thức L = λ × W, ứng dụng trong thực tế và ví dụ từ ngành bán dẫn.
-
-### [10 - Quality Management Basics](01-Foundation/10-Quality-Management-Basics)
-**Quản lý chất lượng hệ thống** - TQM, Six Sigma, Cost of Quality, và ví dụ thực tế 2025.
-
----
-
-## 🎯 Hành Trình Học Tập
-
-### Giai Đoạn 1: Nền Tảng (3-6 tháng)
-Hiểu các khái niệm cốt lõi của SCM
-
-### Giai Đoạn 2: Cơ Bản (6-9 tháng)
-Nắm vững SCM cấp đại học với 6 modules cốt lõi
-
-### Giai Đoạn 3: Nâng Cao (6-9 tháng)
-Chuyên sâu và ứng dụng công nghệ, đặc biệt về nông sản tươi
-
-### Giai Đoạn 4: Chuyên Sâu Nghiên Cứu (3-6 tháng)
-Chuẩn bị nghiên cứu và luận văn
-
-### Giai Đoạn 5: Luận Văn (9-12 tháng)
-Hoàn thành luận văn thạc sỹ
+```
+SCM Learning Journey/
+│
+├── 00-Start-Here/               ⭐ BẮT ĐẦU NGAY!
+│   ├── Self-Assessment
+│   ├── Learning Roadmap
+│   └── Progress Tracker
+│
+├── 01-Foundation/               ✅ SẴN SÀNG
+│   ├── 16 Foundation modules
+│   └── Basic concepts
+│
+├── 02-Basic-SCM/                🔄 CƠ BẢN
+│   ├── 6 Core modules
+│   └── Essential knowledge
+│
+├── 03-Advanced-SCM/             📋 NÂNG CAO
+│   ├── 6 Advanced modules
+│   └── Specialized topics
+│
+├── 07-Case-Studies/             ✅ THỰC TẾ
+│   ├── Durian to China
+│   └── Dragon Fruit to Australia
+│
+└── 08-Templates/                ✅ CÔNG CỤ
+    ├── Note templates
+    └── Exercise templates
+```
 
 ---
 
-## 🚦 Bắt Đầu Ngay
+## 🚦 QUICK START (3 BƯỚC)
 
-1. **Đánh giá trình độ:** Đọc [📊 Self-Assessment Checklist](00-Start-Here/📊%20Self-Assessment%20Checklist.md)
-2. **Tìm hiểu lộ trình:** Đọc [🗺️ Complete Learning Roadmap](00-Start-Here/🗺️%20Complete%20Learning%20Roadmap.md)
-3. **Bắt đầu học:** Bắt đầu từ [🚀 START HERE](00-Start-Here/🚀%20START%20HERE%20-%20SCM%20Learning%20Journey.md)
+### **BƯỚC 1: Self-Assessment** (10 phút)
+Xác định trình độ hiện tại và nên bắt đầu từ đâu
 
----
+### **BƯỚC 2: Chọn Starting Point** (5 phút)
+- **Beginner:** Bắt đầu với Foundation modules
+- **Some experience:** Bắt đầu với Basic SCM modules
+- **Advanced:** Bắt đầu với Specializations
 
-## 💡 Triết Lý Học Tập
-
-> "I hear and I forget. I see and I remember. I do and I understand." - Confucius
-
-- **Active Learning:** Đọc → Viết lại → Giải thích → Làm bài tập → Áp dụng
-- **Spaced Repetition:** Học đều, review thường xuyên
-- **Contextual Learning:** Mỗi concept với ví dụ thực tế từ nông sản Việt Nam
+### **BƯỚC 3: Bắt đầu học** (30 phút/ngày)
+Đọc first module của level đã chọn
 
 ---
 
-**Chúc bạn học tập hiệu quả! 🚀🌱**
+## 🎯 CHƯƠNG TRÌNH TỔNG QUAN
 
-*Last updated: 2025-10-11*
+### **Phase 1: Foundation (Tháng 1-6)**
+Hiểu SCM là gì, tại sao quan trọng
+- 16 foundation modules
+- Focus: Concepts, terminology, basic flows
+
+### **Phase 2: Basic SCM (Tháng 7-15)**
+Nắm vững kiến thức cấp đại học
+- Modules 1-6: Strategy, Demand, Inventory, Procurement, Manufacturing, Logistics
+
+### **Phase 3: Advanced SCM (Tháng 16-24)**
+Chuyên sâu + Fresh Produce specialization
+- Modules 7-12: Network, Risk, Tech, Analytics, Sustainability, Global
+- Modules 28-29: Fresh Produce + Vietnam Exports
+
+### **Phase 4: Research Prep (Tháng 25-30)**
+Research methodology + Literature review
+- Adaptive capability
+- Thesis proposal
+
+### **Phase 5: Thesis (Tháng 31-42)**
+Data collection → Analysis → Writing → Defense
+- Master's degree earned! 🎓
+
+---
+
+## 🌟 ĐIỂM ĐẶC BIỆT
+
+### **1. Digital Garden Approach**
+Không phải course tuyến tính → Mạng lưới kiến thức kết nối
+- Learn by linking concepts
+- Build connections
+- Grow organically
+- Forever useful
+
+### **2. Vietnam Fresh Produce Focus**
+Không chỉ lý thuyết → Ứng dụng thực tế ngay
+- 🥭 Durian sang Trung Quốc (comprehensive case)
+- 🐉 Dragon Fruit sang Australia (comprehensive case)
+- Cold chain, biosecurity, regulations
+- Real career opportunities
+
+### **3. Adaptive Capability**
+Không copy-paste best practices → Hiểu context
+- Legacy SC → Modern SC → Advanced SC
+- SME → Large enterprise
+- Different markets, different products
+- First principles thinking
+
+---
+
+## 💼 SAU KHI HỌC XONG
+
+### **Kiến thức:**
+- ✅ SCM từ A-Z (foundation → advanced)
+- ✅ Fresh produce SC expert
+- ✅ Can design SC for any context
+- ✅ Research capable (Master's level)
+
+### **Kỹ năng:**
+- ✅ Analytical (Excel, Python, optimization)
+- ✅ Strategic (design, evaluate, improve SC)
+- ✅ Practical (regulations, operations, logistics)
+- ✅ Research (methodology, analysis, writing)
+
+### **Career Options:**
+- 💼 SC Manager (export company, 3PL, manufacturer)
+- 💼 Consultant (specialized in ag-export)
+- 💼 Researcher (publish papers, teach)
+- 💼 Entrepreneur (start own export business)
+- 💼 Government (policy, development programs)
+
+### **Expected Salary:**
+- Entry (after 12 mo): 10-15M VND/month
+- Mid-level (after 24 mo): 20-30M VND/month
+- Senior (after 36 mo): 30-50M+ VND/month
+- Plus consulting side income potential
+
+---
+
+## 🚀 SẴN SÀNG BẮT ĐẦU?
+
+### **RIGHT NOW (5 minutes):**
+1. ✅ Đọc overview này
+2. 👉 [[foundation/01-what-is-supply-chain-management|Bắt đầu với Foundation]]
+3. 👉 [[scm-learning-journey/00-start-here|Self-Assessment]]
+
+### **TODAY (1 hour):**
+1. 👉 Đọc Foundation module đầu tiên
+2. 👉 Làm self-assessment
+3. 👉 Lựa chọn learning path
+
+### **THIS WEEK:**
+1. 👉 Hoàn thành 2-3 foundation modules
+2. 👉 [[case-studies/durian-to-china|Xem case study sầu riêng]]
+3. 👉 Sử dụng note templates
+
+---
+
+## 📞 CẦN GIÚP ĐỠ?
+
+### **Self-study tips:**
+- Set consistent schedule (2-3 hours/day)
+- Use Pomodoro (25 min focus + 5 min break)
+- Take notes in your own words
+- Do exercises (don't just read!)
+- Review weekly
+- Connect concepts constantly
+- Apply to real-world examples
+
+---
+
+## 🎉 LỜI CUỐI
+
+**Chào mừng đến với hành trình học SCM!**
+
+Đây là marathon, không phải sprint.
+- 27-42 tháng = long journey
+- Nhưng mỗi bước đều có value
+- Kiên trì = success
+
+**You're investing in:**
+- 🧠 Knowledge that compounds
+- 🛠️ Skills employers want
+- 💼 Career with impact & good income
+- 🌍 Ability to help farmers, exporters, industry
+- 🎓 Master's degree (if you want)
+
+**The journey starts now.**
+
+👉 **[[foundation/01-what-is-supply-chain-management|Start Learning Now 🚀]]**
+
+---
+
+#scm #learning #supply-chain #education #career
+
+*Created: 2025-10-13*
+*Last updated: 2025-10-13*
+*Version: 1.0 - Quartz Version*

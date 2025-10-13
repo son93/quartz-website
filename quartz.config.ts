@@ -17,7 +17,7 @@ const config: QuartzConfig = {
     },
     locale: "vi-VN",
     baseUrl: "wiki.sigman.io.vn",
-    ignorePatterns: ["Private", "private", "Drafts", "Templates", "templates", ".obsidian", "**/Daily Notes/**", "**/*private*.md", "Attachments/private"],
+    ignorePatterns: ["Private", "private", "Drafts", "Templates", "templates", ".obsidian", "**/Daily Notes/**", "**/*private*.md", "Attachments/private", "**/logseq/**", "**/.trash/**", "**/00-Inbox/**", "**/04-Archives/**"],
     defaultDateType: "created",
     theme: {
       fontOrigin: "googleFonts",

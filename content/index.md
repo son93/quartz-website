@@ -37,7 +37,9 @@ This digital garden includes:
 Use the **search bar** above to find specific topics, or explore the **sidebar** to browse by folders and tags.
 
 Some starting points:
-- [[test-quartz-publish|Test Note]] - Example of published content
+- [[scm-learning-journey|Hành Trình Học SCM]] - Chuỗi học tập Supply Chain Management từ cơ bản đến nâng cao
+- [[scm-learning-journey/07-case-studies/durian-to-china|Case Study: Sầu Riêng Xuất Khẩu]] - Phân tích thành công $2.1 tỷ USD
+- [[guides/obsidian-quartz-guide|Hướng Dẫn Obsidian + Quartz]] - Xây dựng Digital Garden
 - Browse by tags using the tag explorer
 
 ---

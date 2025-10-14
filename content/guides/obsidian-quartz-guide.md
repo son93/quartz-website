@@ -105,7 +105,7 @@ Với alias: [[Tên Note|Text hiển thị]]
 
 **Tags:**
 ```markdown
-Inline tags: #supply-chain #scm
+Inline tags: #learning #notes
 Frontmatter tags: (đã có ở trên)
 ```
 
@@ -168,7 +168,7 @@ git push
 - **Daily/:** Daily notes (journal)
 
 ### **2. Naming Conventions**
-- **Descriptive names:** `supply-chain-management.md` thay vì `scm.md`
+- **Descriptive names:** `project-management.md` thay vì `pm.md`
 - **Date prefixes:** `2025-10-13-meeting-notes.md`
 - **Version numbers:** `project-v2.md` khi có major update
 
